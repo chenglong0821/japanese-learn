@@ -1,0 +1,277 @@
+.speaking-page {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: var(--space-lg);
+}
+
+.page-header h1 {
+  margin-bottom: var(--space-sm);
+}
+
+.subtitle {
+  color: var(--text-secondary);
+}
+
+/* 内容布局 */
+.speaking-content {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+@media (max-width: 900px) {
+  .speaking-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 场景列表 */
+.scenes-list h2 {
+  margin-bottom: var(--space-md);
+  font-size: 16px;
+  color: var(--text-secondary);
+}
+
+.scene-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-sm);
+  cursor: pointer;
+  transition: all var(--transition);
+  border: 2px solid transparent;
+}
+
+.scene-item:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.scene-item.active {
+  border-color: var(--primary);
+  background: rgba(231, 76, 60, 0.05);
+}
+
+.scene-icon {
+  font-size: 28px;
+}
+
+.scene-info h4 {
+  margin-bottom: var(--space-xs);
+}
+
+/* 练习区域 */
+.practice-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-xl);
+}
+
+.practice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-lg);
+}
+
+.practice-header h3 {
+  font-size: 24px;
+}
+
+.line-count {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+/* 进度点 */
+.progress-dots {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xl);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--border);
+}
+
+.dot.active {
+  background: var(--primary);
+  transform: scale(1.2);
+}
+
+.dot.completed {
+  background: var(--success);
+}
+
+/* 对话显示 */
+.dialog-display {
+  background: var(--bg);
+  border-radius: var(--radius-md);
+  padding: var(--space-xl);
+  margin-bottom: var(--space-xl);
+}
+
+.current-line {
+  text-align: center;
+}
+
+.speaker-badge {
+  display: inline-block;
+  padding: var(--space-xs) var(--space-md);
+  background: var(--primary);
+  color: white;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: var(--space-md);
+}
+
+.japanese {
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: var(--space-md);
+  color: var(--primary);
+}
+
+.chinese {
+  font-size: 16px;
+  color: var(--text-secondary);
+}
+
+/* 练习控制 */
+.practice-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.record-btn {
+  width: 120px;
+  height: 48px;
+  border-radius: 24px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.record-btn:hover {
+  background: var(--primary-hover);
+  transform: scale(1.05);
+}
+
+.audio-player {
+  height: 40px;
+}
+
+/* 练习建议 */
+.practice-tips {
+  background: var(--bg);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+}
+
+.practice-tips h4 {
+  font-size: 14px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  margin-bottom: var(--space-md);
+}
+
+.practice-tips ul {
+  list-style: none;
+  padding: 0;
+}
+
+.practice-tips li {
+  padding: var(--space-sm) 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.practice-tips li::before {
+  content: '✓ ';
+  color: var(--success);
+  margin-right: var(--space-sm);
+}
+
+/* 空状态 */
+.no-selection {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-xxl);
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.no-selection-icon {
+  font-size: 64px;
+  margin-bottom: var(--space-md);
+}
+
+.no-selection h3 {
+  margin-bottom: var(--space-sm);
+}
+
+.no-selection p {
+  color: var(--text-secondary);
+}
+
+/* 口语技巧 */
+.speaking-tips {
+  margin-top: var(--space-xl);
+}
+
+.speaking-tips h2 {
+  margin-bottom: var(--space-md);
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--space-md);
+}
+
+.tip-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  text-align: center;
+}
+
+.tip-icon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: var(--space-md);
+}
+
+.tip-card h4 {
+  margin-bottom: var(--space-sm);
+}
+
+.tip-card p {
+  font-size: 14px;
+  color: var(--text-secondary);
+}

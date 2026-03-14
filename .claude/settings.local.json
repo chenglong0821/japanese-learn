@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "WebFetch(domain:www.bilibili.com)",
+      "Bash(sleep 3 && curl -s http://localhost:5180/ | grep -o \"日本語N2学習助手\")",
+      "Bash(curl -s http://localhost:5180/ | grep -o \"日本語N2学習助手\")"
+    ]
+  }
+}

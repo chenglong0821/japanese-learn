@@ -1,0 +1,256 @@
+.plan-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: var(--space-lg);
+}
+
+.page-header h1 {
+  margin-bottom: var(--space-sm);
+}
+
+.subtitle {
+  color: var(--text-secondary);
+}
+
+/* 计划概览 */
+.plan-overview {
+  margin-bottom: var(--space-xl);
+}
+
+.overview-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-lg);
+}
+
+.overview-card h3 {
+  margin-bottom: var(--space-md);
+}
+
+.overview-card p {
+  margin-top: var(--space-sm);
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.progress-bar.large {
+  height: 12px;
+}
+
+/* 今日计划 */
+.today-plan {
+  margin-bottom: var(--space-xl);
+}
+
+.today-plan h2 {
+  margin-bottom: var(--space-md);
+}
+
+.today-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-lg);
+  display: flex;
+  gap: var(--space-lg);
+}
+
+.plan-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 80px;
+  padding: var(--space-md);
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  border-radius: var(--radius-md);
+  color: white;
+}
+
+.date-day {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.date-weekday {
+  font-size: 14px;
+}
+
+.plan-content {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-md);
+}
+
+.plan-section h4 {
+  font-size: 14px;
+  margin-bottom: var(--space-xs);
+}
+
+.plan-section p {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* 当前课程 */
+.current-lesson {
+  margin-bottom: var(--space-xl);
+}
+
+.current-lesson h2 {
+  margin-bottom: var(--space-md);
+}
+
+.lesson-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-lg);
+}
+
+.lesson-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.lesson-number {
+  display: inline-block;
+  padding: var(--space-xs) var(--space-md);
+  background: var(--primary);
+  color: white;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.lesson-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.lesson-desc {
+  color: var(--text-secondary);
+  margin-bottom: var(--space-md);
+}
+
+.lesson-meta {
+  display: flex;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+/* 课程列表 */
+.lessons-list {
+  margin-bottom: var(--space-xl);
+}
+
+.lessons-list h2 {
+  margin-bottom: var(--space-md);
+}
+
+.lessons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: var(--space-sm);
+}
+
+.lesson-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  background: var(--bg-card);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  font-size: 14px;
+  transition: all var(--transition);
+}
+
+.lesson-item.current {
+  border-color: var(--primary);
+  background: rgba(231, 76, 60, 0.05);
+}
+
+.lesson-item.completed {
+  opacity: 0.7;
+}
+
+.lesson-num {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.lesson-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.check-icon {
+  color: var(--success);
+  font-weight: bold;
+}
+
+/* 即将计划 */
+.upcoming-plans h2 {
+  margin-bottom: var(--space-md);
+}
+
+.upcoming-list {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-md);
+}
+
+.upcoming-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  border-bottom: 1px solid var(--border);
+}
+
+.upcoming-item:last-child {
+  border-bottom: none;
+}
+
+.upcoming-date {
+  min-width: 60px;
+  font-weight: 500;
+}
+
+.upcoming-lessons {
+  color: var(--text-secondary);
+}
+
+.no-plan {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .today-card {
+    flex-direction: column;
+  }
+
+  .plan-date {
+    flex-direction: row;
+    gap: var(--space-sm);
+  }
+
+  .lessons-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

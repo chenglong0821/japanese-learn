@@ -1,0 +1,256 @@
+.grammar-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: var(--space-lg);
+}
+
+.page-header h1 {
+  margin-bottom: var(--space-sm);
+}
+
+.subtitle {
+  color: var(--text-secondary);
+}
+
+/* 级别筛选 */
+.level-filter {
+  display: flex;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.filter-btn.active {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.filter-count {
+  opacity: 0.7;
+  margin-left: var(--space-xs);
+}
+
+/* 内容布局 */
+.grammar-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+@media (max-width: 1024px) {
+  .grammar-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 语法列表 */
+.grammar-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.grammar-item {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  cursor: pointer;
+  transition: all var(--transition);
+  border: 2px solid transparent;
+  position: relative;
+}
+
+.grammar-item:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.grammar-item.active {
+  border-color: var(--primary);
+}
+
+.grammar-item.learned {
+  background: rgba(39, 174, 96, 0.05);
+}
+
+.grammar-item-header {
+  display: flex;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.level-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.level-n5 {
+  background: #E8F5E9;
+  color: #2E7D32;
+}
+
+.level-n4 {
+  background: #E3F2FD;
+  color: #1565C0;
+}
+
+.level-n3 {
+  background: #FFF3E0;
+  color: #EF6C00;
+}
+
+.level-n2 {
+  background: #FCE4EC;
+  color: #C2185B;
+}
+
+.lesson-tag {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.grammar-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: var(--space-xs);
+}
+
+.grammar-form {
+  font-family: var(--font-jp);
+  font-size: 14px;
+  color: var(--primary);
+  margin-bottom: var(--space-xs);
+}
+
+.grammar-meaning {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.learned-badge {
+  position: absolute;
+  top: var(--space-md);
+  right: var(--space-md);
+  font-size: 11px;
+  color: var(--success);
+  font-weight: 500;
+}
+
+/* 语法详情 */
+.grammar-detail {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-lg);
+  height: fit-content;
+  position: sticky;
+  top: var(--space-lg);
+}
+
+.detail-header {
+  display: flex;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.detail-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: var(--space-lg);
+}
+
+.detail-section {
+  margin-bottom: var(--space-lg);
+}
+
+.detail-section h3 {
+  font-size: 14px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--space-sm);
+}
+
+.detail-form {
+  font-family: var(--font-jp);
+  font-size: 18px;
+  padding: var(--space-md);
+  background: var(--bg);
+  border-radius: var(--radius-sm);
+  color: var(--primary);
+}
+
+.examples {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.example-item {
+  padding: var(--space-md);
+  background: var(--bg);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--primary);
+}
+
+.example-jp {
+  font-size: 16px;
+  margin-bottom: var(--space-xs);
+  color: var(--text-primary);
+}
+
+.example-cn {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+/* 语法统计 */
+.grammar-stats {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-lg);
+}
+
+.grammar-stats h3 {
+  margin-bottom: var(--space-md);
+}
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+}
+
+.stat-box .stat-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--space-xs);
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .stats-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

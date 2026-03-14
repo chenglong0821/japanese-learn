@@ -1,0 +1,309 @@
+.listening-page {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: var(--space-lg);
+}
+
+.page-header h1 {
+  margin-bottom: var(--space-sm);
+}
+
+.subtitle {
+  color: var(--text-secondary);
+}
+
+/* 内容布局 */
+.listening-content {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+@media (max-width: 900px) {
+  .listening-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 听力列表 */
+.listening-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.listening-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition);
+  border: 2px solid transparent;
+}
+
+.listening-item:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.listening-item.active {
+  border-color: var(--primary);
+  background: rgba(231, 76, 60, 0.05);
+}
+
+.listening-item.completed {
+  background: rgba(39, 174, 96, 0.05);
+}
+
+.item-icon {
+  font-size: 28px;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-info h4 {
+  margin-bottom: var(--space-xs);
+}
+
+.item-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.level {
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.level-n5 {
+  background: #E8F5E9;
+  color: #2E7D32;
+}
+
+.level-n4 {
+  background: #E3F2FD;
+  color: #1565C0;
+}
+
+.level-n3 {
+  background: #FFF3E0;
+  color: #EF6C00;
+}
+
+.completed-icon {
+  color: var(--success);
+  font-weight: bold;
+}
+
+/* 播放器 */
+.player-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-xl);
+  text-align: center;
+}
+
+.player-title {
+  font-size: 24px;
+  margin-bottom: var(--space-xs);
+}
+
+.player-title-jp {
+  color: var(--text-secondary);
+  font-size: 16px;
+  margin-bottom: var(--space-xl);
+}
+
+.player-controls {
+  margin-bottom: var(--space-lg);
+}
+
+.play-btn {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: none;
+  background: var(--primary);
+  font-size: 32px;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.play-btn:hover {
+  transform: scale(1.05);
+  background: var(--primary-hover);
+}
+
+.progress-section {
+  margin-bottom: var(--space-lg);
+}
+
+.seek-bar {
+  width: 100%;
+  height: 8px;
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--border);
+  border-radius: 4px;
+  outline: none;
+}
+
+.seek-bar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--primary);
+  cursor: pointer;
+}
+
+.time-display {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--space-sm);
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.speed-control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.speed-control span {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.speed-btn {
+  padding: var(--space-xs) var(--space-sm);
+  border: 1px solid var(--border);
+  background: transparent;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.speed-btn.active {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.transcript-btn {
+  margin-bottom: var(--space-lg);
+}
+
+/* 原文显示 */
+.transcript {
+  text-align: left;
+  padding: var(--space-lg);
+  background: var(--bg);
+  border-radius: var(--radius-md);
+}
+
+.transcript-jp,
+.transcript-cn {
+  margin-bottom: var(--space-md);
+}
+
+.transcript-jp:last-child,
+.transcript-cn:last-child {
+  margin-bottom: 0;
+}
+
+.transcript h4 {
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  margin-bottom: var(--space-sm);
+}
+
+.transcript-jp p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.transcript-cn p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* 空状态 */
+.no-selection {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-xxl);
+  text-align: center;
+}
+
+.no-selection-icon {
+  font-size: 64px;
+  margin-bottom: var(--space-md);
+}
+
+.no-selection h3 {
+  margin-bottom: var(--space-sm);
+}
+
+.no-selection p {
+  color: var(--text-secondary);
+}
+
+/* 听力技巧 */
+.listening-tips {
+  margin-top: var(--space-xl);
+}
+
+.listening-tips h2 {
+  margin-bottom: var(--space-md);
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--space-md);
+}
+
+.tip-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  text-align: center;
+}
+
+.tip-icon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: var(--space-md);
+}
+
+.tip-card h4 {
+  margin-bottom: var(--space-sm);
+}
+
+.tip-card p {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
